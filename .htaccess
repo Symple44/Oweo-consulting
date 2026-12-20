@@ -18,6 +18,12 @@
     # Rediriger uniquement la variante index.html de l’accueil.
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
     RewriteRule ^index\.html$ https://oweo-solutions.fr/ [R=301,L]
+
+    # Une seule adresse par page : /page et /page/ redirigent vers /page.html
+    # quand ce fichier existe (évite le doublon créé par la négociation de contenu).
+    RewriteCond %{THE_REQUEST} \s/+([^.?\s]+?)/?[\s?]
+    RewriteCond %{DOCUMENT_ROOT}/%1.html -f
+    RewriteRule ^ https://oweo-solutions.fr/%1.html [R=301,L]
 </IfModule>
 
 # -------------------- SÉCURITÉ --------------------
