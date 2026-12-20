@@ -2,10 +2,10 @@
 
 /* ÉQUIPE */
     Fondateur: Nicolas Dubain
-    Contact: nicolas.dubain@oweo-consulting.fr
-    LinkedIn: https://linkedin.com/company/oweo-consulting
+    Contact: nicolas.dubain@oweo-solutions.fr
+    LinkedIn: https://linkedin.com/company/oweo-solutions
     Localisation: Orvault — Nantes, France
-    Membre de: French Tech Nantes — La Cantine
+    Membre de: French Tech Nantes — La Cantine, SCMF (Syndicat de la Construction Métallique de France)
 
 /* SITE */
     Nom: Oweo

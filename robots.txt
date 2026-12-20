@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://oweo-consulting.fr/sitemap.xml
-
-# Host
-Host: oweo-consulting.fr
+Sitemap: https://oweo-solutions.fr/sitemap.xml

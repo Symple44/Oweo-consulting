@@ -1,0 +1,34 @@
+# Oweo Solutions
+
+> Cabinet de conseil numérique basé à Orvault (Nantes), spécialisé dans l'industrie. Oweo Solutions accompagne les PME et ETI industrielles : conseil, pilotage de projet (AMOA), intégration de logiciels, développement sur mesure et intelligence artificielle. Oweo développe aussi TopSteel, un ERP pour la construction métallique.
+
+Fondé en 2025 par Nicolas Dubain. Membre de la SCMF (Syndicat de la Construction Métallique de France) et de la French Tech Nantes. Intervient dans toute la France.
+
+## Offres
+
+- Conseil et état des lieux des outils numériques d'une entreprise industrielle
+- Pilotage de projet (AMOA) : chef de projet côté client, face aux intégrateurs et éditeurs
+- Intégration et accompagnement Dolibarr (ERP et CRM open source pour PME)
+- TopSteel : ERP de la construction métallique (charpente, chaudronnerie, serrurerie), développé par Oweo
+- Intégration Salesforce et interfaçage de données entre CRM, ERP et comptabilité
+- Accompagnement Pennylane et préparation à la facture électronique (Oweo ne revend pas Pennylane)
+- Développement sur mesure : configurateurs, applications d'atelier, portails
+- Intelligence artificielle : assistant documentaire, lecture automatique de documents, installation sur les serveurs du client
+
+## Secteurs
+
+Toute l'industrie, avec des spécialités : construction métallique, chaudronnerie, serrurerie et métallerie, chauffage et bois (industrie), métallurgie.
+
+## Pages
+
+- [Accueil](https://oweo-solutions.fr/) : métiers, besoins clients, secteurs, TopSteel, IA, méthode, contact
+- [Conseil ERP](https://oweo-solutions.fr/conseil-erp-metallurgie.html) : choix d'ERP, cahier des charges, reprise de données, pilotage de projet
+- [Développement sur mesure](https://oweo-solutions.fr/developpement-logiciel-metallurgie.html) : configurateurs 3D, imbrication, lecture DSTV, outils connectés à l'ERP
+- [Tableaux de bord](https://oweo-solutions.fr/bi-pilotage-industriel.html) : tableaux de bord de production, marge par affaire, suivi commercial
+- [TopSteel](https://topsteel.fr) : site de l'ERP
+
+## Contact
+
+- Téléphone : 06 86 76 81 31
+- Email : nicolas.dubain@oweo-solutions.fr
+- Adresse : Orvault (44700), Nantes, France
