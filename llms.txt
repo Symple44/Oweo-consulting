@@ -22,9 +22,9 @@ Toute l'industrie, avec des spécialités : construction métallique, chaudronne
 ## Pages
 
 - [Accueil](https://oweo-solutions.fr/) : métiers, besoins clients, secteurs, TopSteel, IA, méthode, contact
-- [Conseil ERP métallurgie](https://oweo-solutions.fr/conseil-erp-metallurgie.html) : audit SI, choix d'ERP, reprise de données
-- [Développement logiciel métallurgie](https://oweo-solutions.fr/developpement-logiciel-metallurgie.html) : configurateurs 3D, imbrication, lecture DSTV, outils connectés à l'ERP
-- [BI et pilotage industriel](https://oweo-solutions.fr/bi-pilotage-industriel.html) : tableaux de bord de production, marge par affaire, suivi commercial
+- [Conseil ERP](https://oweo-solutions.fr/conseil-erp-metallurgie.html) : choix d'ERP, cahier des charges, reprise de données, pilotage de projet
+- [Développement sur mesure](https://oweo-solutions.fr/developpement-logiciel-metallurgie.html) : configurateurs 3D, imbrication, lecture DSTV, outils connectés à l'ERP
+- [Tableaux de bord](https://oweo-solutions.fr/bi-pilotage-industriel.html) : tableaux de bord de production, marge par affaire, suivi commercial
 - [TopSteel](https://topsteel.fr) : site de l'ERP
 
 ## Contact
@@ -32,4 +32,3 @@ Toute l'industrie, avec des spécialités : construction métallique, chaudronne
 - Téléphone : 06 86 76 81 31
 - Email : nicolas.dubain@oweo-solutions.fr
 - Adresse : Orvault (44700), Nantes, France
-- Rendez-vous : https://calendly.com/nicolas-dubain/30min
