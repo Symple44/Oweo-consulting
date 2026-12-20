@@ -7,6 +7,11 @@
     RewriteEngine On
     RewriteBase /
 
+    # Ancien domaine : toute page de oweo-consulting.fr (avec ou sans www)
+    # redirige vers la même page sur oweo-solutions.fr.
+    RewriteCond %{HTTP_HOST} ^(www\.)?oweo-consulting\.fr$ [NC]
+    RewriteRule ^(.*)$ https://oweo-solutions.fr/$1 [R=301,L]
+
     # Forcer HTTPS
     RewriteCond %{HTTPS} off
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
